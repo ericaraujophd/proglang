@@ -1,0 +1,20 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 58284a0e-bd8b-4501-af01-77d3dc89b429
+  title: CS214 - Concepts of Programming Languages
+  # description:
+  # keywords: []
+  authors:
+    - name: Eric Araújo
+      email: eric.araujo@calvin.edu
+      orcid: 0000-0003-4263-9075
+      corresponding: true
+  # github:
+  bibliography: references.bib
+  # To autogenerate a Table of Contents, run "myst init --write-toc"
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
